@@ -1,10 +1,9 @@
-# All_About_Linux
-
 Random knowledge about Linux from the Internet<br>
 Sources so far: <br>
-https://linuxjourney.com/
+https://linuxjourney.com/ <br>
+https://roadmap.sh/linux <br>
 
-## What's Linux
+# What's Linux
 
 The kernel is the most important piece in the operating system. It allows the hardware to talk to the software. It also does a whole lot of other things, but for now, just know that the kernel controls pretty much everything that happens on your system.
 
